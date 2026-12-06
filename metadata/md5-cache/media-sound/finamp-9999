@@ -1,0 +1,13 @@
+BDEPEND=sys-apps/gendesk >=dev-vcs/git-1.8.2.1[curl]
+DEFINED_PHASES=compile configure install unpack
+DEPEND=media-video/mpv virtual/flutter media-video/mpv
+DESCRIPTION=An open source Jellyfin music player
+EAPI=8
+HOMEPAGE=https://github.com/finamp-app/finamp
+INHERIT=git-r3
+LICENSE=MPL-2.0
+PROPERTIES=live
+RDEPEND=media-video/mpv
+SLOT=0
+_eclasses_=git-r3	e6c2f983e006e805160436c75a0c1562
+_md5_=66e058d98d73768113e6afda43bb955b
