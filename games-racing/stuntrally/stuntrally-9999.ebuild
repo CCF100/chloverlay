@@ -18,6 +18,7 @@ RDEPEND="
 	media-libs/libvorbis
 	media-libs/openal
 	dev-libs/boost
+	x11-base/xorg-fonts
 	"
 #DEPEND="${RDEPEND}"
 #BDEPEND="virtual/pkgconfig"
@@ -75,3 +76,10 @@ src_install() {
 	ln -sv /usr/share/sr3/sr-editor3 ${D}"/usr/bin/sr-editor3"
 	make_desktop_entry /usr/bin/stuntrally3
 }
+
+pkg_postinst() {
+	einfo "if the binary complains it cannot find fonts, running"
+	einfo "xset fp rehash"
+	einfo "as your user should fix the problem."
+}
+
