@@ -26,6 +26,11 @@ IUSE=""
 #src_unpack() {
 #}
 
+src_prepare() {
+        cp -v arch/arm64/configs/radxa_qcom_7_3_defconfig ${S}/.config
+	default
+}
+
 #src_configure() {
 #}
 
